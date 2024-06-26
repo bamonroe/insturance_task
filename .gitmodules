@@ -1,0 +1,6 @@
+[submodule "static/multi_lot/submodules/logic_sub"]
+	path = static/multi_lot/submodules/logic_sub
+	url = https://git.bamonroe.com/otree/logic_sub
+[submodule "static/insurance_task/submodules/logic_sub"]
+	path = static/insurance_task/submodules/logic_sub
+	url = https://git.bamonroe.com/otree/logic_sub
