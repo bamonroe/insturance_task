@@ -1,0 +1,197 @@
+{% extends "global/Page.html" %}
+{% load otree static %}
+
+{% block title %}
+{{fdat.gen_config.task_name}}
+{% endblock %}
+{% block content %}
+
+<!--
+{{source|safe}}
+-->
+
+<style>
+.chart {
+	width:  400px;
+	height: 550px;
+	background-color: powderblue;
+	display:inline-block;
+}
+#both_charts {
+	width : 810px;
+}
+
+</style>
+
+<p><h4>
+	Decision: <font color = "red"><b id="round_number">{{player.round_number}}</b></font> of <span id="number_of_rounds">{{fdat.number_of_rounds}}</span>
+</h4></p>
+
+    <button type="button" id="btn_instructions">Show instructions</button>
+    <div id = "instructions" style="display:none">
+            <iframe src={{ video_url }} width="640" height="360" frameborder="0" allow="autoplay; fullscreen" allowfullscreen></iframe>
+    </div>
+    <script>
+        $('#btn_instructions').click(function() {
+            $('#instructions').toggle();
+            $(this).html( $(this).html() == 'Show instructions' ? 'Hide instructions' : 'Show instructions' );
+        });
+    </script>
+
+<div id = "full_div">
+
+	<span id="title"></span>
+	<div id="both_charts">
+		<div class='chart' id="chart">
+			Current Option
+			<canvas id="lot" width="400" height="400"></canvas>
+			<div id="lot_legend"></div>
+		</div>
+		<div class='chart' id="chosen">
+			Chosen Option
+			<canvas id="lot_c" width="400" height="400"></canvas>
+			<div id="lot_legend_c"></div>
+		</div>
+	</div>
+	<br>
+
+	<div id = "clot_div" >
+		<div>
+			Option <span id="clot_num"></span> of <span id="max_lotnum"></span>
+		</div>
+		<input type="range" min="0" max="1" value="0" class="slider" id="clot">
+	</div>
+
+</div>
+
+{% endblock %}
+
+{% block scripts %}
+
+<script type="module">
+	//{{htname}}.mkview(, "full_div", 0, 1);
+</script>
+
+<script>
+
+	// Draw the basic canvas elements
+	let canvas = document.getElementById("lot");
+	let canvas_c = document.getElementById("lot_c");
+
+	let ctx = canvas.getContext("2d");
+	let ctx_c = canvas_c.getContext("2d");
+
+	// The data for this round
+	let fdat = {{fdat|json}};
+
+	// How many lotteries are there to show
+	let n_opt = Object.keys(fdat["pair"]["options"]).length;
+
+	// Make the slider bound to this many
+	$("#clot_num").html(1);
+	$("#clot").attr("max", n_opt - 1);
+	$("#max_lotnum").html(n_opt);
+
+	// Keep track of which lottery is currently being shown
+	let cur_lot = 0;
+	let chosen_lot = 0;
+
+	let draw_slice = function(ctx, centerX, centerY, radius, startAngle, endAngle, color) {
+		ctx.fillStyle = color;
+		ctx.beginPath();
+		ctx.moveTo(centerX,centerY);
+		ctx.arc(centerX, centerY, radius, startAngle, endAngle);
+		ctx.closePath();
+		ctx.fill();
+	}
+
+	let draw_labels = function(ctx, centerX, centerY, radius, startAngle, endAngle, color, label) {
+
+		let x = centerX + radius / 2 * Math.cos(startAngle + endAngle / 2);
+		let y = centerY + radius / 2 * Math.cos(startAngle + endAngle / 2);
+
+		ctx.fillStyle = "#FFFFFF";
+		ctx.font = "bold 20px Arial";
+		ctx.fillText("R" + label, x, y);
+	}
+
+
+	let draw_chart = function(ctx, canvas, chart_type) {
+
+		// Clear the canvas
+		ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+		let lnum = chart_type == "option" ? cur_lot : chosen_lot;
+
+		// Get the current lottery
+		let clot = fdat["pair"]["options"][lnum];
+
+		// The outcomes for this lottery
+		let outcomes = clot["outcomes"];
+		// The captions associated with each outcome
+		let captions = clot["captions"];
+		// The events associated with each outcome
+		let events = clot["probabilities"];
+		// The number of possible outcomes
+		let n_events = Object.keys(events).length;
+		// The summed events
+		let etotal = events.reduce((a, b) => a + b);
+		// The actual probabilities. These will be used for the fraction of the circle shaded
+		let probs = []
+		for (let i = 0; i < n_events; i++) {
+			probs[i] = events[i] / etotal;
+		}
+
+		let colors = ["#F8766D", "#A3A500", "#00BF7D"];
+
+		// X and Y coordinates for the center of the pie
+		let coord = [200, 200];
+		let radius = 150;
+
+		let legend = "";
+
+		let arc_init = 0;
+		for (let i = 0; i < n_events; i++) {
+			let arc_final = probs[i] * 2 * Math.PI + arc_init;
+			if (arc_final == arc_init) {
+					legend += "<br>\n";
+					continue;
+			}
+
+			draw_slice(ctx, coord[0], coord[1], radius, arc_init, arc_final, colors[i]);
+			draw_labels(ctx, coord[0], coord[1], radius, arc_init, arc_final, colors[i], outcomes[i]);
+			arc_init = arc_final;
+
+			legend += "<span style='display:inline-block;width:20px;background-color:" + colors[i] + ";'>&nbsp;</span>" + captions[i] + "<br>\n";
+
+		}
+
+		if (chart_type == "option") {
+			$("#lot_legend").html(legend);
+		} else {
+			$("#lot_legend_c").html(legend);
+		}
+
+	};
+
+	draw_chart(ctx, canvas, "option");
+	draw_chart(ctx_c, canvas_c, "choice");
+
+	$("#clot").on('input', function() {
+			cur_lot = $("#clot").val();
+			$("#clot_num").html(Number(cur_lot) + 1);
+			draw_chart(ctx, canvas, "option");
+	});
+
+	$("#chart").on('click', function() {
+			cur_lot = $("#clot").val();
+			chosen_lot = cur_lot;
+			draw_chart(ctx_c, canvas_c, "choice");
+	});
+
+	$("#title").html(fdat["pair"]["title"]);
+
+	
+</script>
+
+{% endblock %}

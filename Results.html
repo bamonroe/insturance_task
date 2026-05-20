@@ -1,0 +1,28 @@
+{% extends "global/Page.html" %}
+{% load otree static %}
+
+{% block title %}
+	{{beliefs.beldat.gen_config.task_name}}
+{% endblock %}
+{% block content %}
+
+{{source|safe}}
+
+<style>
+#decision {
+	font-size: x-large;
+}
+</style>
+
+
+<div id = "full_div"></div>
+
+{% endblock %}
+
+{% block scripts %}
+
+<script type="module">
+	{{htname}}.mkview({{beliefs|json}}, "full_div", 1, 1);
+</script>
+
+{% endblock %}

@@ -1,0 +1,24 @@
+{% extends "global/Page.html" %}
+{% load otree static %}
+
+{% block title %}
+{% endblock %}
+
+{% block content %}
+<h1> {{gen_config.task_name}}</h1>
+
+<p><h4>
+	Information for Decision: <font color = "red"><b id="round_number">{{player.round_number}}</b></font> of <span id="number_of_rounds">{{number_of_rounds}}</span>
+</h4></p>
+
+<div id="intro"></div>
+{% next_button %}
+{% endblock %}
+{% block scripts %}
+
+<script type="module">
+	import {set_intro} from '/static/{{Constants.htname}}/extra_dat.js';
+	set_intro({{full_dat | json}}, {{intro | json}}, {{beldat | json}});
+</script>
+
+{% endblock %}

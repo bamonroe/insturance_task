@@ -1,0 +1,22 @@
+# The name of the task as shown to subjects
+task_name : Risk Task
+
+# The lottery set config(s) to use
+lottery_config: default
+
+# The task config to use
+task_config: default
+
+# The overview page to be shown to subjects
+overview: default
+
+# The URL for the video instructions
+video_url : "https://www.youtube.com/embed/dQw4w9WgXcQ"
+
+# This is run during the hidden setup page to generate random fields that can
+# possibly be used in other intro pages or tasks pages.
+extra_dat:
+  placeholder:
+    text:  "@@sub@options@@"
+    options:
+      - "hey there"

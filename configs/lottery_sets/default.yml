@@ -1,0 +1,3600 @@
+wx4A:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 6
+  - 0
+  labels:
+  - ''
+  - 6 in 6
+  - ''
+  captions:
+  - ''
+  - Win if number is 1, 2, 3, 4, 5, or 6
+  - ''
+  gid: wx1
+wx50A:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 2
+  - 4
+  - 0
+  labels:
+  - 2 in 6
+  - 4 in 6
+  - ''
+  captions:
+  - Win if number is 5, or 6
+  - Win if number is 1, 2, 3, or 4
+  - ''
+  gid: wx1
+wx80A:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 2
+  - 4
+  - 0
+  labels:
+  - 2 in 6
+  - 4 in 6
+  - ''
+  captions:
+  - Win if number is 5, or 6
+  - Win if number is 1, 2, 3, or 4
+  - ''
+  gid: wx1
+wx36A:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 3
+  - 3
+  - 0
+  labels:
+  - 3 in 6
+  - 3 in 6
+  - ''
+  captions:
+  - Win if number is 4, 5, or 6
+  - Win if number is 1, 2, or 3
+  - ''
+  gid: wx1
+wx98A:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 6
+  - 0
+  labels:
+  - ''
+  - 6 in 6
+  - ''
+  captions:
+  - ''
+  - Win if number is 1, 2, 3, 4, 5, or 6
+  - ''
+  gid: wx1
+wx26A:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 6
+  - 0
+  labels:
+  - ''
+  - 6 in 6
+  - ''
+  captions:
+  - ''
+  - Win if number is 1, 2, 3, 4, 5, or 6
+  - ''
+  gid: wx1
+wx20A:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 4
+  - 2
+  labels:
+  - ''
+  - 4 in 6
+  - 2 in 6
+  captions:
+  - ''
+  - Win if number is 3, 4, 5, or 6
+  - Win if number is 1, or 2
+  gid: wx1
+wx47A:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 3
+  - 3
+  labels:
+  - ''
+  - 3 in 6
+  - 3 in 6
+  captions:
+  - ''
+  - Win if number is 4, 5, or 6
+  - Win if number is 1, 2, or 3
+  gid: wx1
+wx78A:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 1
+  - 5
+  - 0
+  labels:
+  - 1 in 6
+  - 5 in 6
+  - ''
+  captions:
+  - Win if number is 6
+  - Win if number is 1, 2, 3, 4, or 5
+  - ''
+  gid: wx1
+wx46A:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 3
+  - 3
+  labels:
+  - ''
+  - 3 in 6
+  - 3 in 6
+  captions:
+  - ''
+  - Win if number is 4, 5, or 6
+  - Win if number is 1, 2, or 3
+  gid: wx1
+wx15A:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 4
+  - 2
+  labels:
+  - ''
+  - 4 in 6
+  - 2 in 6
+  captions:
+  - ''
+  - Win if number is 3, 4, 5, or 6
+  - Win if number is 1, or 2
+  gid: wx2
+wx56A:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 5
+  - 1
+  labels:
+  - ''
+  - 5 in 6
+  - 1 in 6
+  captions:
+  - ''
+  - Win if number is 2, 3, 4, 5, or 6
+  - Win if number is 1
+  gid: wx2
+wx88A:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 4
+  - 2
+  labels:
+  - ''
+  - 4 in 6
+  - 2 in 6
+  captions:
+  - ''
+  - Win if number is 3, 4, 5, or 6
+  - Win if number is 1, or 2
+  gid: wx2
+wx74A:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 0
+  - 6
+  - 0
+  labels:
+  - ''
+  - 6 in 6
+  - ''
+  captions:
+  - ''
+  - Win if number is 1, 2, 3, 4, 5, or 6
+  - ''
+  gid: wx2
+wx12A:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 1
+  - 5
+  - 0
+  labels:
+  - 1 in 6
+  - 5 in 6
+  - ''
+  captions:
+  - Win if number is 6
+  - Win if number is 1, 2, 3, 4, or 5
+  - ''
+  gid: wx2
+wx44A:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 5
+  - 1
+  labels:
+  - ''
+  - 5 in 6
+  - 1 in 6
+  captions:
+  - ''
+  - Win if number is 2, 3, 4, 5, or 6
+  - Win if number is 1
+  gid: wx2
+wx31A:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 0
+  - 6
+  - 0
+  labels:
+  - ''
+  - 6 in 6
+  - ''
+  captions:
+  - ''
+  - Win if number is 1, 2, 3, 4, 5, or 6
+  - ''
+  gid: wx2
+wx64A:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 6
+  - 0
+  labels:
+  - ''
+  - 6 in 6
+  - ''
+  captions:
+  - ''
+  - Win if number is 1, 2, 3, 4, 5, or 6
+  - ''
+  gid: wx2
+wx2A:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 0
+  - 5
+  - 1
+  labels:
+  - ''
+  - 5 in 6
+  - 1 in 6
+  captions:
+  - ''
+  - Win if number is 2, 3, 4, 5, or 6
+  - Win if number is 1
+  gid: wx2
+wx85A:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 4
+  - 2
+  labels:
+  - ''
+  - 4 in 6
+  - 2 in 6
+  captions:
+  - ''
+  - Win if number is 3, 4, 5, or 6
+  - Win if number is 1, or 2
+  gid: wx2
+wx5A:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 1
+  - 4
+  - 1
+  labels:
+  - 1 in 6
+  - 4 in 6
+  - 1 in 6
+  captions:
+  - Win if number is 6
+  - Win if number is 2, 3, 4, or 5
+  - Win if number is 1
+  gid: wx3
+wx51A:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 2
+  - 4
+  - 0
+  labels:
+  - 2 in 6
+  - 4 in 6
+  - ''
+  captions:
+  - Win if number is 5, or 6
+  - Win if number is 1, 2, 3, or 4
+  - ''
+  gid: wx3
+wx81A:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 2
+  - 4
+  - 0
+  labels:
+  - 2 in 6
+  - 4 in 6
+  - ''
+  captions:
+  - Win if number is 5, or 6
+  - Win if number is 1, 2, 3, or 4
+  - ''
+  gid: wx3
+wx37A:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 3
+  - 3
+  - 0
+  labels:
+  - 3 in 6
+  - 3 in 6
+  - ''
+  captions:
+  - Win if number is 4, 5, or 6
+  - Win if number is 1, 2, or 3
+  - ''
+  gid: wx3
+wx99A:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 6
+  - 0
+  labels:
+  - ''
+  - 6 in 6
+  - ''
+  captions:
+  - ''
+  - Win if number is 1, 2, 3, 4, 5, or 6
+  - ''
+  gid: wx3
+wx40A:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 5
+  - 1
+  labels:
+  - ''
+  - 5 in 6
+  - 1 in 6
+  captions:
+  - ''
+  - Win if number is 2, 3, 4, 5, or 6
+  - Win if number is 1
+  gid: wx3
+wx21A:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 4
+  - 2
+  labels:
+  - ''
+  - 4 in 6
+  - 2 in 6
+  captions:
+  - ''
+  - Win if number is 3, 4, 5, or 6
+  - Win if number is 1, or 2
+  gid: wx3
+wx48A:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 3
+  - 3
+  labels:
+  - ''
+  - 3 in 6
+  - 3 in 6
+  captions:
+  - ''
+  - Win if number is 4, 5, or 6
+  - Win if number is 1, 2, or 3
+  gid: wx3
+wx79A:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 1
+  - 5
+  - 0
+  labels:
+  - 1 in 6
+  - 5 in 6
+  - ''
+  captions:
+  - Win if number is 6
+  - Win if number is 1, 2, 3, 4, or 5
+  - ''
+  gid: wx3
+wx49A:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 3
+  - 3
+  labels:
+  - ''
+  - 3 in 6
+  - 3 in 6
+  captions:
+  - ''
+  - Win if number is 4, 5, or 6
+  - Win if number is 1, 2, or 3
+  gid: wx3
+wx16A:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 3
+  - 3
+  labels:
+  - ''
+  - 3 in 6
+  - 3 in 6
+  captions:
+  - ''
+  - Win if number is 4, 5, or 6
+  - Win if number is 1, 2, or 3
+  gid: wx4
+wx57A:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 5
+  - 1
+  labels:
+  - ''
+  - 5 in 6
+  - 1 in 6
+  captions:
+  - ''
+  - Win if number is 2, 3, 4, 5, or 6
+  - Win if number is 1
+  gid: wx4
+wx89A:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 4
+  - 2
+  labels:
+  - ''
+  - 4 in 6
+  - 2 in 6
+  captions:
+  - ''
+  - Win if number is 3, 4, 5, or 6
+  - Win if number is 1, or 2
+  gid: wx4
+wx75A:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 0
+  - 6
+  - 0
+  labels:
+  - ''
+  - 6 in 6
+  - ''
+  captions:
+  - ''
+  - Win if number is 1, 2, 3, 4, 5, or 6
+  - ''
+  gid: wx4
+wx13A:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 6
+  - 0
+  labels:
+  - ''
+  - 6 in 6
+  - ''
+  captions:
+  - ''
+  - Win if number is 1, 2, 3, 4, 5, or 6
+  - ''
+  gid: wx4
+wx45A:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 5
+  - 1
+  labels:
+  - ''
+  - 5 in 6
+  - 1 in 6
+  captions:
+  - ''
+  - Win if number is 2, 3, 4, 5, or 6
+  - Win if number is 1
+  gid: wx4
+wx32A:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 1
+  - 5
+  - 0
+  labels:
+  - 1 in 6
+  - 5 in 6
+  - ''
+  captions:
+  - Win if number is 6
+  - Win if number is 1, 2, 3, 4, or 5
+  - ''
+  gid: wx4
+wx69A:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 0
+  - 3
+  - 3
+  labels:
+  - ''
+  - 3 in 6
+  - 3 in 6
+  captions:
+  - ''
+  - Win if number is 4, 5, or 6
+  - Win if number is 1, 2, or 3
+  gid: wx4
+wx3A:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 1
+  - 4
+  - 1
+  labels:
+  - 1 in 6
+  - 4 in 6
+  - 1 in 6
+  captions:
+  - Win if number is 6
+  - Win if number is 2, 3, 4, or 5
+  - Win if number is 1
+  gid: wx4
+wx86A:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 3
+  - 3
+  labels:
+  - ''
+  - 3 in 6
+  - 3 in 6
+  captions:
+  - ''
+  - Win if number is 4, 5, or 6
+  - Win if number is 1, 2, or 3
+  gid: wx4
+wx6A:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 1
+  - 4
+  - 1
+  labels:
+  - 1 in 6
+  - 4 in 6
+  - 1 in 6
+  captions:
+  - Win if number is 6
+  - Win if number is 2, 3, 4, or 5
+  - Win if number is 1
+  gid: wx5
+wx52A:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 1
+  - 5
+  - 0
+  labels:
+  - 1 in 6
+  - 5 in 6
+  - ''
+  captions:
+  - Win if number is 6
+  - Win if number is 1, 2, 3, 4, or 5
+  - ''
+  gid: wx5
+wx82A:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 1
+  - 5
+  - 0
+  labels:
+  - 1 in 6
+  - 5 in 6
+  - ''
+  captions:
+  - Win if number is 6
+  - Win if number is 1, 2, 3, 4, or 5
+  - ''
+  gid: wx5
+wx38A:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 2
+  - 4
+  - 0
+  labels:
+  - 2 in 6
+  - 4 in 6
+  - ''
+  captions:
+  - Win if number is 5, or 6
+  - Win if number is 1, 2, 3, or 4
+  - ''
+  gid: wx5
+wx9A:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 6
+  - 0
+  labels:
+  - ''
+  - 6 in 6
+  - ''
+  captions:
+  - ''
+  - Win if number is 1, 2, 3, 4, 5, or 6
+  - ''
+  gid: wx5
+wx41A:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 5
+  - 1
+  labels:
+  - ''
+  - 5 in 6
+  - 1 in 6
+  captions:
+  - ''
+  - Win if number is 2, 3, 4, 5, or 6
+  - Win if number is 1
+  gid: wx5
+wx22A:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 5
+  - 1
+  labels:
+  - ''
+  - 5 in 6
+  - 1 in 6
+  captions:
+  - ''
+  - Win if number is 2, 3, 4, 5, or 6
+  - Win if number is 1
+  gid: wx5
+wx61A:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 5
+  - 1
+  labels:
+  - ''
+  - 5 in 6
+  - 1 in 6
+  captions:
+  - ''
+  - Win if number is 2, 3, 4, 5, or 6
+  - Win if number is 1
+  gid: wx5
+wx94A:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 1
+  - 5
+  - 0
+  labels:
+  - 1 in 6
+  - 5 in 6
+  - ''
+  captions:
+  - Win if number is 6
+  - Win if number is 1, 2, 3, 4, or 5
+  - ''
+  gid: wx5
+wx55A:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 2
+  - 4
+  - 0
+  labels:
+  - 2 in 6
+  - 4 in 6
+  - ''
+  captions:
+  - Win if number is 5, or 6
+  - Win if number is 1, 2, 3, or 4
+  - ''
+  gid: wx5
+wx17A:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 3
+  - 3
+  - 0
+  labels:
+  - 3 in 6
+  - 3 in 6
+  - ''
+  captions:
+  - Win if number is 4, 5, or 6
+  - Win if number is 1, 2, or 3
+  - ''
+  gid: wx6
+wx58A:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 5
+  - 1
+  labels:
+  - ''
+  - 5 in 6
+  - 1 in 6
+  captions:
+  - ''
+  - Win if number is 2, 3, 4, 5, or 6
+  - Win if number is 1
+  gid: wx6
+wx90A:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 4
+  - 2
+  labels:
+  - ''
+  - 4 in 6
+  - 2 in 6
+  captions:
+  - ''
+  - Win if number is 3, 4, 5, or 6
+  - Win if number is 1, or 2
+  gid: wx6
+wx76A:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 0
+  - 6
+  - 0
+  labels:
+  - ''
+  - 6 in 6
+  - ''
+  captions:
+  - ''
+  - Win if number is 1, 2, 3, 4, 5, or 6
+  - ''
+  gid: wx6
+wx14A:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 6
+  - 0
+  labels:
+  - ''
+  - 6 in 6
+  - ''
+  captions:
+  - ''
+  - Win if number is 1, 2, 3, 4, 5, or 6
+  - ''
+  gid: wx6
+wx65A:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 3
+  - 3
+  - 0
+  labels:
+  - 3 in 6
+  - 3 in 6
+  - ''
+  captions:
+  - Win if number is 4, 5, or 6
+  - Win if number is 1, 2, or 3
+  - ''
+  gid: wx6
+wx33A:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 1
+  - 5
+  - 0
+  labels:
+  - 1 in 6
+  - 5 in 6
+  - ''
+  captions:
+  - Win if number is 6
+  - Win if number is 1, 2, 3, 4, or 5
+  - ''
+  gid: wx6
+wx70A:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 0
+  - 3
+  - 3
+  labels:
+  - ''
+  - 3 in 6
+  - 3 in 6
+  captions:
+  - ''
+  - Win if number is 4, 5, or 6
+  - Win if number is 1, 2, or 3
+  gid: wx6
+wx27A:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 3
+  - 3
+  - 0
+  labels:
+  - 3 in 6
+  - 3 in 6
+  - ''
+  captions:
+  - Win if number is 4, 5, or 6
+  - Win if number is 1, 2, or 3
+  - ''
+  gid: wx6
+wx87A:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 4
+  - 2
+  labels:
+  - ''
+  - 4 in 6
+  - 2 in 6
+  captions:
+  - ''
+  - Win if number is 3, 4, 5, or 6
+  - Win if number is 1, or 2
+  gid: wx6
+wx7A:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 1
+  - 4
+  - 1
+  labels:
+  - 1 in 6
+  - 4 in 6
+  - 1 in 6
+  captions:
+  - Win if number is 6
+  - Win if number is 2, 3, 4, or 5
+  - Win if number is 1
+  gid: wx7
+wx53A:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 1
+  - 5
+  - 0
+  labels:
+  - 1 in 6
+  - 5 in 6
+  - ''
+  captions:
+  - Win if number is 6
+  - Win if number is 1, 2, 3, 4, or 5
+  - ''
+  gid: wx7
+wx83A:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 1
+  - 5
+  - 0
+  labels:
+  - 1 in 6
+  - 5 in 6
+  - ''
+  captions:
+  - Win if number is 6
+  - Win if number is 1, 2, 3, 4, or 5
+  - ''
+  gid: wx7
+wx39A:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 2
+  - 4
+  - 0
+  labels:
+  - 2 in 6
+  - 4 in 6
+  - ''
+  captions:
+  - Win if number is 5, or 6
+  - Win if number is 1, 2, 3, or 4
+  - ''
+  gid: wx7
+wx10A:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 6
+  - 0
+  labels:
+  - ''
+  - 6 in 6
+  - ''
+  captions:
+  - ''
+  - Win if number is 1, 2, 3, 4, 5, or 6
+  - ''
+  gid: wx7
+wx42A:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 5
+  - 1
+  labels:
+  - ''
+  - 5 in 6
+  - 1 in 6
+  captions:
+  - ''
+  - Win if number is 2, 3, 4, 5, or 6
+  - Win if number is 1
+  gid: wx7
+wx23A:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 5
+  - 1
+  labels:
+  - ''
+  - 5 in 6
+  - 1 in 6
+  captions:
+  - ''
+  - Win if number is 2, 3, 4, 5, or 6
+  - Win if number is 1
+  gid: wx7
+wx62A:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 5
+  - 1
+  labels:
+  - ''
+  - 5 in 6
+  - 1 in 6
+  captions:
+  - ''
+  - Win if number is 2, 3, 4, 5, or 6
+  - Win if number is 1
+  gid: wx7
+wx95A:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 1
+  - 5
+  - 0
+  labels:
+  - 1 in 6
+  - 5 in 6
+  - ''
+  captions:
+  - Win if number is 6
+  - Win if number is 1, 2, 3, 4, or 5
+  - ''
+  gid: wx7
+wx68A:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 0
+  - 3
+  - 3
+  labels:
+  - ''
+  - 3 in 6
+  - 3 in 6
+  captions:
+  - ''
+  - Win if number is 4, 5, or 6
+  - Win if number is 1, 2, or 3
+  gid: wx7
+wx18A:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 3
+  - 3
+  - 0
+  labels:
+  - 3 in 6
+  - 3 in 6
+  - ''
+  captions:
+  - Win if number is 4, 5, or 6
+  - Win if number is 1, 2, or 3
+  - ''
+  gid: wx8
+wx59A:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 4
+  - 2
+  labels:
+  - ''
+  - 4 in 6
+  - 2 in 6
+  captions:
+  - ''
+  - Win if number is 3, 4, 5, or 6
+  - Win if number is 1, or 2
+  gid: wx8
+wx91A:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 4
+  - 2
+  labels:
+  - ''
+  - 4 in 6
+  - 2 in 6
+  captions:
+  - ''
+  - Win if number is 3, 4, 5, or 6
+  - Win if number is 1, or 2
+  gid: wx8
+wx96A:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 6
+  - 0
+  labels:
+  - ''
+  - 6 in 6
+  - ''
+  captions:
+  - ''
+  - Win if number is 1, 2, 3, 4, 5, or 6
+  - ''
+  gid: wx8
+wx24A:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 6
+  - 0
+  labels:
+  - ''
+  - 6 in 6
+  - ''
+  captions:
+  - ''
+  - Win if number is 1, 2, 3, 4, 5, or 6
+  - ''
+  gid: wx8
+wx66A:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 6
+  - 0
+  labels:
+  - ''
+  - 6 in 6
+  - ''
+  captions:
+  - ''
+  - Win if number is 1, 2, 3, 4, 5, or 6
+  - ''
+  gid: wx8
+wx34A:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 2
+  - 4
+  - 0
+  labels:
+  - 2 in 6
+  - 4 in 6
+  - ''
+  captions:
+  - Win if number is 5, or 6
+  - Win if number is 1, 2, 3, or 4
+  - ''
+  gid: wx8
+wx71A:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 0
+  - 6
+  - 0
+  labels:
+  - ''
+  - 6 in 6
+  - ''
+  captions:
+  - ''
+  - Win if number is 1, 2, 3, 4, 5, or 6
+  - ''
+  gid: wx8
+wx28A:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 0
+  - 3
+  - 3
+  labels:
+  - ''
+  - 3 in 6
+  - 3 in 6
+  captions:
+  - ''
+  - Win if number is 4, 5, or 6
+  - Win if number is 1, 2, or 3
+  gid: wx8
+wx93A:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 3
+  - 3
+  - 0
+  labels:
+  - 3 in 6
+  - 3 in 6
+  - ''
+  captions:
+  - Win if number is 4, 5, or 6
+  - Win if number is 1, 2, or 3
+  - ''
+  gid: wx8
+wx8A:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 1
+  - 4
+  - 1
+  labels:
+  - 1 in 6
+  - 4 in 6
+  - 1 in 6
+  captions:
+  - Win if number is 6
+  - Win if number is 2, 3, 4, or 5
+  - Win if number is 1
+  gid: wx9
+wx54A:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 1
+  - 5
+  - 0
+  labels:
+  - 1 in 6
+  - 5 in 6
+  - ''
+  captions:
+  - Win if number is 6
+  - Win if number is 1, 2, 3, 4, or 5
+  - ''
+  gid: wx9
+wx84A:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 1
+  - 5
+  - 0
+  labels:
+  - 1 in 6
+  - 5 in 6
+  - ''
+  captions:
+  - Win if number is 6
+  - Win if number is 1, 2, 3, 4, or 5
+  - ''
+  gid: wx9
+wx73A:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 0
+  - 6
+  - 0
+  labels:
+  - ''
+  - 6 in 6
+  - ''
+  captions:
+  - ''
+  - Win if number is 1, 2, 3, 4, 5, or 6
+  - ''
+  gid: wx9
+wx11A:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 6
+  - 0
+  labels:
+  - ''
+  - 6 in 6
+  - ''
+  captions:
+  - ''
+  - Win if number is 1, 2, 3, 4, 5, or 6
+  - ''
+  gid: wx9
+wx43A:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 5
+  - 1
+  labels:
+  - ''
+  - 5 in 6
+  - 1 in 6
+  captions:
+  - ''
+  - Win if number is 2, 3, 4, 5, or 6
+  - Win if number is 1
+  gid: wx9
+wx30A:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 0
+  - 6
+  - 0
+  labels:
+  - ''
+  - 6 in 6
+  - ''
+  captions:
+  - ''
+  - Win if number is 1, 2, 3, 4, 5, or 6
+  - ''
+  gid: wx9
+wx63A:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 6
+  - 0
+  labels:
+  - ''
+  - 6 in 6
+  - ''
+  captions:
+  - ''
+  - Win if number is 1, 2, 3, 4, 5, or 6
+  - ''
+  gid: wx9
+wx1A:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 0
+  - 2
+  - 4
+  labels:
+  - ''
+  - 2 in 6
+  - 4 in 6
+  captions:
+  - ''
+  - Win if number is 5, or 6
+  - Win if number is 1, 2, 3, or 4
+  gid: wx9
+wx77A:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 1
+  - 5
+  - 0
+  labels:
+  - 1 in 6
+  - 5 in 6
+  - ''
+  captions:
+  - Win if number is 6
+  - Win if number is 1, 2, 3, 4, or 5
+  - ''
+  gid: wx9
+wx19A:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 2
+  - 4
+  - 0
+  labels:
+  - 2 in 6
+  - 4 in 6
+  - ''
+  captions:
+  - Win if number is 5, or 6
+  - Win if number is 1, 2, 3, or 4
+  - ''
+  gid: wx10
+wx60A:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 4
+  - 2
+  labels:
+  - ''
+  - 4 in 6
+  - 2 in 6
+  captions:
+  - ''
+  - Win if number is 3, 4, 5, or 6
+  - Win if number is 1, or 2
+  gid: wx10
+wx92A:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 4
+  - 2
+  labels:
+  - ''
+  - 4 in 6
+  - 2 in 6
+  captions:
+  - ''
+  - Win if number is 3, 4, 5, or 6
+  - Win if number is 1, or 2
+  gid: wx10
+wx97A:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 6
+  - 0
+  labels:
+  - ''
+  - 6 in 6
+  - ''
+  captions:
+  - ''
+  - Win if number is 1, 2, 3, 4, 5, or 6
+  - ''
+  gid: wx10
+wx25A:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 6
+  - 0
+  labels:
+  - ''
+  - 6 in 6
+  - ''
+  captions:
+  - ''
+  - Win if number is 1, 2, 3, 4, 5, or 6
+  - ''
+  gid: wx10
+wx67A:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 0
+  - 6
+  - 0
+  labels:
+  - ''
+  - 6 in 6
+  - ''
+  captions:
+  - ''
+  - Win if number is 1, 2, 3, 4, 5, or 6
+  - ''
+  gid: wx10
+wx35A:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 2
+  - 4
+  - 0
+  labels:
+  - 2 in 6
+  - 4 in 6
+  - ''
+  captions:
+  - Win if number is 5, or 6
+  - Win if number is 1, 2, 3, or 4
+  - ''
+  gid: wx10
+wx72A:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 0
+  - 6
+  - 0
+  labels:
+  - ''
+  - 6 in 6
+  - ''
+  captions:
+  - ''
+  - Win if number is 1, 2, 3, 4, 5, or 6
+  - ''
+  gid: wx10
+wx29A:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 0
+  - 5
+  - 1
+  labels:
+  - ''
+  - 5 in 6
+  - 1 in 6
+  captions:
+  - ''
+  - Win if number is 2, 3, 4, 5, or 6
+  - Win if number is 1
+  gid: wx10
+wx100A:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 4
+  - 2
+  - 0
+  labels:
+  - 4 in 6
+  - 2 in 6
+  - ''
+  captions:
+  - Win if number is 3, 4, 5, or 6
+  - Win if number is 1, or 2
+  - ''
+  gid: wx10
+wx4B:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 1
+  - 0
+  - 5
+  labels:
+  - 1 in 6
+  - ''
+  - 5 in 6
+  captions:
+  - Win if number is 6
+  - ''
+  - Win if number is 1, 2, 3, 4, or 5
+  gid: wx1
+wx50B:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 3
+  - 0
+  - 3
+  labels:
+  - 3 in 6
+  - ''
+  - 3 in 6
+  captions:
+  - Win if number is 4, 5, or 6
+  - ''
+  - Win if number is 1, 2, or 3
+  gid: wx1
+wx80B:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 3
+  - 0
+  - 3
+  labels:
+  - 3 in 6
+  - ''
+  - 3 in 6
+  captions:
+  - Win if number is 4, 5, or 6
+  - ''
+  - Win if number is 1, 2, or 3
+  gid: wx1
+wx36B:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 4
+  - 0
+  - 2
+  labels:
+  - 4 in 6
+  - ''
+  - 2 in 6
+  captions:
+  - Win if number is 3, 4, 5, or 6
+  - ''
+  - Win if number is 1, or 2
+  gid: wx1
+wx98B:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 4
+  - 0
+  - 2
+  labels:
+  - 4 in 6
+  - ''
+  - 2 in 6
+  captions:
+  - Win if number is 3, 4, 5, or 6
+  - ''
+  - Win if number is 1, or 2
+  gid: wx1
+wx26B:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 3
+  - 0
+  - 3
+  labels:
+  - 3 in 6
+  - ''
+  - 3 in 6
+  captions:
+  - Win if number is 4, 5, or 6
+  - ''
+  - Win if number is 1, 2, or 3
+  gid: wx1
+wx20B:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 2
+  - 0
+  - 4
+  labels:
+  - 2 in 6
+  - ''
+  - 4 in 6
+  captions:
+  - Win if number is 5, or 6
+  - ''
+  - Win if number is 1, 2, 3, or 4
+  gid: wx1
+wx47B:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 1
+  - 0
+  - 5
+  labels:
+  - 1 in 6
+  - ''
+  - 5 in 6
+  captions:
+  - Win if number is 6
+  - ''
+  - Win if number is 1, 2, 3, 4, or 5
+  gid: wx1
+wx78B:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 2
+  - 0
+  - 4
+  labels:
+  - 2 in 6
+  - ''
+  - 4 in 6
+  captions:
+  - Win if number is 5, or 6
+  - ''
+  - Win if number is 1, 2, 3, or 4
+  gid: wx1
+wx46B:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 1
+  - 0
+  - 5
+  labels:
+  - 1 in 6
+  - ''
+  - 5 in 6
+  captions:
+  - Win if number is 6
+  - ''
+  - Win if number is 1, 2, 3, 4, or 5
+  gid: wx1
+wx15B:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 2
+  - 0
+  - 4
+  labels:
+  - 2 in 6
+  - ''
+  - 4 in 6
+  captions:
+  - Win if number is 5, or 6
+  - ''
+  - Win if number is 1, 2, 3, or 4
+  gid: wx2
+wx56B:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 4
+  - 0
+  - 2
+  labels:
+  - 4 in 6
+  - ''
+  - 2 in 6
+  captions:
+  - Win if number is 3, 4, 5, or 6
+  - ''
+  - Win if number is 1, or 2
+  gid: wx2
+wx88B:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 3
+  - 0
+  - 3
+  labels:
+  - 3 in 6
+  - ''
+  - 3 in 6
+  captions:
+  - Win if number is 4, 5, or 6
+  - ''
+  - Win if number is 1, 2, or 3
+  gid: wx2
+wx74B:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 1
+  - 0
+  - 5
+  labels:
+  - 1 in 6
+  - ''
+  - 5 in 6
+  captions:
+  - Win if number is 6
+  - ''
+  - Win if number is 1, 2, 3, 4, or 5
+  gid: wx2
+wx12B:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 2
+  - 0
+  - 4
+  labels:
+  - 2 in 6
+  - ''
+  - 4 in 6
+  captions:
+  - Win if number is 5, or 6
+  - ''
+  - Win if number is 1, 2, 3, or 4
+  gid: wx2
+wx44B:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 4
+  - 0
+  - 2
+  labels:
+  - 4 in 6
+  - ''
+  - 2 in 6
+  captions:
+  - Win if number is 3, 4, 5, or 6
+  - ''
+  - Win if number is 1, or 2
+  gid: wx2
+wx31B:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 3
+  - 0
+  - 3
+  labels:
+  - 3 in 6
+  - ''
+  - 3 in 6
+  captions:
+  - Win if number is 4, 5, or 6
+  - ''
+  - Win if number is 1, 2, or 3
+  gid: wx2
+wx64B:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 5
+  - 0
+  - 1
+  labels:
+  - 5 in 6
+  - ''
+  - 1 in 6
+  captions:
+  - Win if number is 2, 3, 4, 5, or 6
+  - ''
+  - Win if number is 1
+  gid: wx2
+wx2B:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 1
+  - 0
+  - 5
+  labels:
+  - 1 in 6
+  - ''
+  - 5 in 6
+  captions:
+  - Win if number is 6
+  - ''
+  - Win if number is 1, 2, 3, 4, or 5
+  gid: wx2
+wx85B:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 1
+  - 0
+  - 5
+  labels:
+  - 1 in 6
+  - ''
+  - 5 in 6
+  captions:
+  - Win if number is 6
+  - ''
+  - Win if number is 1, 2, 3, 4, or 5
+  gid: wx2
+wx5B:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 4
+  - 0
+  - 2
+  labels:
+  - 4 in 6
+  - ''
+  - 2 in 6
+  captions:
+  - Win if number is 3, 4, 5, or 6
+  - ''
+  - Win if number is 1, or 2
+  gid: wx3
+wx51B:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 3
+  - 0
+  - 3
+  labels:
+  - 3 in 6
+  - ''
+  - 3 in 6
+  captions:
+  - Win if number is 4, 5, or 6
+  - ''
+  - Win if number is 1, 2, or 3
+  gid: wx3
+wx81B:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 3
+  - 0
+  - 3
+  labels:
+  - 3 in 6
+  - ''
+  - 3 in 6
+  captions:
+  - Win if number is 4, 5, or 6
+  - ''
+  - Win if number is 1, 2, or 3
+  gid: wx3
+wx37B:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 4
+  - 0
+  - 2
+  labels:
+  - 4 in 6
+  - ''
+  - 2 in 6
+  captions:
+  - Win if number is 3, 4, 5, or 6
+  - ''
+  - Win if number is 1, or 2
+  gid: wx3
+wx99B:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 4
+  - 0
+  - 2
+  labels:
+  - 4 in 6
+  - ''
+  - 2 in 6
+  captions:
+  - Win if number is 3, 4, 5, or 6
+  - ''
+  - Win if number is 1, or 2
+  gid: wx3
+wx40B:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 4
+  - 0
+  - 2
+  labels:
+  - 4 in 6
+  - ''
+  - 2 in 6
+  captions:
+  - Win if number is 3, 4, 5, or 6
+  - ''
+  - Win if number is 1, or 2
+  gid: wx3
+wx21B:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 2
+  - 0
+  - 4
+  labels:
+  - 2 in 6
+  - ''
+  - 4 in 6
+  captions:
+  - Win if number is 5, or 6
+  - ''
+  - Win if number is 1, 2, 3, or 4
+  gid: wx3
+wx48B:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 1
+  - 0
+  - 5
+  labels:
+  - 1 in 6
+  - ''
+  - 5 in 6
+  captions:
+  - Win if number is 6
+  - ''
+  - Win if number is 1, 2, 3, 4, or 5
+  gid: wx3
+wx79B:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 2
+  - 0
+  - 4
+  labels:
+  - 2 in 6
+  - ''
+  - 4 in 6
+  captions:
+  - Win if number is 5, or 6
+  - ''
+  - Win if number is 1, 2, 3, or 4
+  gid: wx3
+wx49B:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 2
+  - 0
+  - 4
+  labels:
+  - 2 in 6
+  - ''
+  - 4 in 6
+  captions:
+  - Win if number is 5, or 6
+  - ''
+  - Win if number is 1, 2, 3, or 4
+  gid: wx3
+wx16B:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 2
+  - 0
+  - 4
+  labels:
+  - 2 in 6
+  - ''
+  - 4 in 6
+  captions:
+  - Win if number is 5, or 6
+  - ''
+  - Win if number is 1, 2, 3, or 4
+  gid: wx4
+wx57B:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 3
+  - 0
+  - 3
+  labels:
+  - 3 in 6
+  - ''
+  - 3 in 6
+  captions:
+  - Win if number is 4, 5, or 6
+  - ''
+  - Win if number is 1, 2, or 3
+  gid: wx4
+wx89B:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 3
+  - 0
+  - 3
+  labels:
+  - 3 in 6
+  - ''
+  - 3 in 6
+  captions:
+  - Win if number is 4, 5, or 6
+  - ''
+  - Win if number is 1, 2, or 3
+  gid: wx4
+wx75B:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 1
+  - 0
+  - 5
+  labels:
+  - 1 in 6
+  - ''
+  - 5 in 6
+  captions:
+  - Win if number is 6
+  - ''
+  - Win if number is 1, 2, 3, 4, or 5
+  gid: wx4
+wx13B:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 5
+  - 0
+  - 1
+  labels:
+  - 5 in 6
+  - ''
+  - 1 in 6
+  captions:
+  - Win if number is 2, 3, 4, 5, or 6
+  - ''
+  - Win if number is 1
+  gid: wx4
+wx45B:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 4
+  - 0
+  - 2
+  labels:
+  - 4 in 6
+  - ''
+  - 2 in 6
+  captions:
+  - Win if number is 3, 4, 5, or 6
+  - ''
+  - Win if number is 1, or 2
+  gid: wx4
+wx32B:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 2
+  - 0
+  - 4
+  labels:
+  - 2 in 6
+  - ''
+  - 4 in 6
+  captions:
+  - Win if number is 5, or 6
+  - ''
+  - Win if number is 1, 2, 3, or 4
+  gid: wx4
+wx69B:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 2
+  - 0
+  - 4
+  labels:
+  - 2 in 6
+  - ''
+  - 4 in 6
+  captions:
+  - Win if number is 5, or 6
+  - ''
+  - Win if number is 1, 2, 3, or 4
+  gid: wx4
+wx3B:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 2
+  - 0
+  - 4
+  labels:
+  - 2 in 6
+  - ''
+  - 4 in 6
+  captions:
+  - Win if number is 5, or 6
+  - ''
+  - Win if number is 1, 2, 3, or 4
+  gid: wx4
+wx86B:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 2
+  - 0
+  - 4
+  labels:
+  - 2 in 6
+  - ''
+  - 4 in 6
+  captions:
+  - Win if number is 5, or 6
+  - ''
+  - Win if number is 1, 2, 3, or 4
+  gid: wx4
+wx6B:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 3
+  - 0
+  - 3
+  labels:
+  - 3 in 6
+  - ''
+  - 3 in 6
+  captions:
+  - Win if number is 4, 5, or 6
+  - ''
+  - Win if number is 1, 2, or 3
+  gid: wx5
+wx52B:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 5
+  - 0
+  - 1
+  labels:
+  - 5 in 6
+  - ''
+  - 1 in 6
+  captions:
+  - Win if number is 2, 3, 4, 5, or 6
+  - ''
+  - Win if number is 1
+  gid: wx5
+wx82B:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 5
+  - 0
+  - 1
+  labels:
+  - 5 in 6
+  - ''
+  - 1 in 6
+  captions:
+  - Win if number is 2, 3, 4, 5, or 6
+  - ''
+  - Win if number is 1
+  gid: wx5
+wx38B:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 4
+  - 0
+  - 2
+  labels:
+  - 4 in 6
+  - ''
+  - 2 in 6
+  captions:
+  - Win if number is 3, 4, 5, or 6
+  - ''
+  - Win if number is 1, or 2
+  gid: wx5
+wx9B:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 5
+  - 0
+  - 1
+  labels:
+  - 5 in 6
+  - ''
+  - 1 in 6
+  captions:
+  - Win if number is 2, 3, 4, 5, or 6
+  - ''
+  - Win if number is 1
+  gid: wx5
+wx41B:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 4
+  - 0
+  - 2
+  labels:
+  - 4 in 6
+  - ''
+  - 2 in 6
+  captions:
+  - Win if number is 3, 4, 5, or 6
+  - ''
+  - Win if number is 1, or 2
+  gid: wx5
+wx22B:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 4
+  - 0
+  - 2
+  labels:
+  - 4 in 6
+  - ''
+  - 2 in 6
+  captions:
+  - Win if number is 3, 4, 5, or 6
+  - ''
+  - Win if number is 1, or 2
+  gid: wx5
+wx61B:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 4
+  - 0
+  - 2
+  labels:
+  - 4 in 6
+  - ''
+  - 2 in 6
+  captions:
+  - Win if number is 3, 4, 5, or 6
+  - ''
+  - Win if number is 1, or 2
+  gid: wx5
+wx94B:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 2
+  - 0
+  - 4
+  labels:
+  - 2 in 6
+  - ''
+  - 4 in 6
+  captions:
+  - Win if number is 5, or 6
+  - ''
+  - Win if number is 1, 2, 3, or 4
+  gid: wx5
+wx55B:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 5
+  - 0
+  - 1
+  labels:
+  - 5 in 6
+  - ''
+  - 1 in 6
+  captions:
+  - Win if number is 2, 3, 4, 5, or 6
+  - ''
+  - Win if number is 1
+  gid: wx5
+wx17B:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 5
+  - 0
+  - 1
+  labels:
+  - 5 in 6
+  - ''
+  - 1 in 6
+  captions:
+  - Win if number is 2, 3, 4, 5, or 6
+  - ''
+  - Win if number is 1
+  gid: wx6
+wx58B:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 3
+  - 0
+  - 3
+  labels:
+  - 3 in 6
+  - ''
+  - 3 in 6
+  captions:
+  - Win if number is 4, 5, or 6
+  - ''
+  - Win if number is 1, 2, or 3
+  gid: wx6
+wx90B:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 3
+  - 0
+  - 3
+  labels:
+  - 3 in 6
+  - ''
+  - 3 in 6
+  captions:
+  - Win if number is 4, 5, or 6
+  - ''
+  - Win if number is 1, 2, or 3
+  gid: wx6
+wx76B:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 1
+  - 0
+  - 5
+  labels:
+  - 1 in 6
+  - ''
+  - 5 in 6
+  captions:
+  - Win if number is 6
+  - ''
+  - Win if number is 1, 2, 3, 4, or 5
+  gid: wx6
+wx14B:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 5
+  - 0
+  - 1
+  labels:
+  - 5 in 6
+  - ''
+  - 1 in 6
+  captions:
+  - Win if number is 2, 3, 4, 5, or 6
+  - ''
+  - Win if number is 1
+  gid: wx6
+wx65B:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 4
+  - 0
+  - 2
+  labels:
+  - 4 in 6
+  - ''
+  - 2 in 6
+  captions:
+  - Win if number is 3, 4, 5, or 6
+  - ''
+  - Win if number is 1, or 2
+  gid: wx6
+wx33B:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 2
+  - 0
+  - 4
+  labels:
+  - 2 in 6
+  - ''
+  - 4 in 6
+  captions:
+  - Win if number is 5, or 6
+  - ''
+  - Win if number is 1, 2, 3, or 4
+  gid: wx6
+wx70B:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 2
+  - 0
+  - 4
+  labels:
+  - 2 in 6
+  - ''
+  - 4 in 6
+  captions:
+  - Win if number is 5, or 6
+  - ''
+  - Win if number is 1, 2, 3, or 4
+  gid: wx6
+wx27B:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 5
+  - 0
+  - 1
+  labels:
+  - 5 in 6
+  - ''
+  - 1 in 6
+  captions:
+  - Win if number is 2, 3, 4, 5, or 6
+  - ''
+  - Win if number is 1
+  gid: wx6
+wx87B:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 1
+  - 0
+  - 5
+  labels:
+  - 1 in 6
+  - ''
+  - 5 in 6
+  captions:
+  - Win if number is 6
+  - ''
+  - Win if number is 1, 2, 3, 4, or 5
+  gid: wx6
+wx7B:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 3
+  - 0
+  - 3
+  labels:
+  - 3 in 6
+  - ''
+  - 3 in 6
+  captions:
+  - Win if number is 4, 5, or 6
+  - ''
+  - Win if number is 1, 2, or 3
+  gid: wx7
+wx53B:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 5
+  - 0
+  - 1
+  labels:
+  - 5 in 6
+  - ''
+  - 1 in 6
+  captions:
+  - Win if number is 2, 3, 4, 5, or 6
+  - ''
+  - Win if number is 1
+  gid: wx7
+wx83B:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 3
+  - 0
+  - 3
+  labels:
+  - 3 in 6
+  - ''
+  - 3 in 6
+  captions:
+  - Win if number is 4, 5, or 6
+  - ''
+  - Win if number is 1, 2, or 3
+  gid: wx7
+wx39B:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 4
+  - 0
+  - 2
+  labels:
+  - 4 in 6
+  - ''
+  - 2 in 6
+  captions:
+  - Win if number is 3, 4, 5, or 6
+  - ''
+  - Win if number is 1, or 2
+  gid: wx7
+wx10B:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 1
+  - 0
+  - 5
+  labels:
+  - 1 in 6
+  - ''
+  - 5 in 6
+  captions:
+  - Win if number is 6
+  - ''
+  - Win if number is 1, 2, 3, 4, or 5
+  gid: wx7
+wx42B:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 1
+  - 0
+  - 5
+  labels:
+  - 1 in 6
+  - ''
+  - 5 in 6
+  captions:
+  - Win if number is 6
+  - ''
+  - Win if number is 1, 2, 3, 4, or 5
+  gid: wx7
+wx23B:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 4
+  - 0
+  - 2
+  labels:
+  - 4 in 6
+  - ''
+  - 2 in 6
+  captions:
+  - Win if number is 3, 4, 5, or 6
+  - ''
+  - Win if number is 1, or 2
+  gid: wx7
+wx62B:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 4
+  - 0
+  - 2
+  labels:
+  - 4 in 6
+  - ''
+  - 2 in 6
+  captions:
+  - Win if number is 3, 4, 5, or 6
+  - ''
+  - Win if number is 1, or 2
+  gid: wx7
+wx95B:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 2
+  - 0
+  - 4
+  labels:
+  - 2 in 6
+  - ''
+  - 4 in 6
+  captions:
+  - Win if number is 5, or 6
+  - ''
+  - Win if number is 1, 2, 3, or 4
+  gid: wx7
+wx68B:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 2
+  - 0
+  - 4
+  labels:
+  - 2 in 6
+  - ''
+  - 4 in 6
+  captions:
+  - Win if number is 5, or 6
+  - ''
+  - Win if number is 1, 2, 3, or 4
+  gid: wx7
+wx18B:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 4
+  - 0
+  - 2
+  labels:
+  - 4 in 6
+  - ''
+  - 2 in 6
+  captions:
+  - Win if number is 3, 4, 5, or 6
+  - ''
+  - Win if number is 1, or 2
+  gid: wx8
+wx59B:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 3
+  - 0
+  - 3
+  labels:
+  - 3 in 6
+  - ''
+  - 3 in 6
+  captions:
+  - Win if number is 4, 5, or 6
+  - ''
+  - Win if number is 1, 2, or 3
+  gid: wx8
+wx91B:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 3
+  - 0
+  - 3
+  labels:
+  - 3 in 6
+  - ''
+  - 3 in 6
+  captions:
+  - Win if number is 4, 5, or 6
+  - ''
+  - Win if number is 1, 2, or 3
+  gid: wx8
+wx96B:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 5
+  - 0
+  - 1
+  labels:
+  - 5 in 6
+  - ''
+  - 1 in 6
+  captions:
+  - Win if number is 2, 3, 4, 5, or 6
+  - ''
+  - Win if number is 1
+  gid: wx8
+wx24B:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 3
+  - 0
+  - 3
+  labels:
+  - 3 in 6
+  - ''
+  - 3 in 6
+  captions:
+  - Win if number is 4, 5, or 6
+  - ''
+  - Win if number is 1, 2, or 3
+  gid: wx8
+wx66B:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 5
+  - 0
+  - 1
+  labels:
+  - 5 in 6
+  - ''
+  - 1 in 6
+  captions:
+  - Win if number is 2, 3, 4, 5, or 6
+  - ''
+  - Win if number is 1
+  gid: wx8
+wx34B:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 3
+  - 0
+  - 3
+  labels:
+  - 3 in 6
+  - ''
+  - 3 in 6
+  captions:
+  - Win if number is 4, 5, or 6
+  - ''
+  - Win if number is 1, 2, or 3
+  gid: wx8
+wx71B:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 1
+  - 0
+  - 5
+  labels:
+  - 1 in 6
+  - ''
+  - 5 in 6
+  captions:
+  - Win if number is 6
+  - ''
+  - Win if number is 1, 2, 3, 4, or 5
+  gid: wx8
+wx28B:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 2
+  - 0
+  - 4
+  labels:
+  - 2 in 6
+  - ''
+  - 4 in 6
+  captions:
+  - Win if number is 5, or 6
+  - ''
+  - Win if number is 1, 2, 3, or 4
+  gid: wx8
+wx93B:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 5
+  - 0
+  - 1
+  labels:
+  - 5 in 6
+  - ''
+  - 1 in 6
+  captions:
+  - Win if number is 2, 3, 4, 5, or 6
+  - ''
+  - Win if number is 1
+  gid: wx8
+wx8B:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 2
+  - 0
+  - 4
+  labels:
+  - 2 in 6
+  - ''
+  - 4 in 6
+  captions:
+  - Win if number is 5, or 6
+  - ''
+  - Win if number is 1, 2, 3, or 4
+  gid: wx9
+wx54B:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 2
+  - 0
+  - 4
+  labels:
+  - 2 in 6
+  - ''
+  - 4 in 6
+  captions:
+  - Win if number is 5, or 6
+  - ''
+  - Win if number is 1, 2, 3, or 4
+  gid: wx9
+wx84B:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 3
+  - 0
+  - 3
+  labels:
+  - 3 in 6
+  - ''
+  - 3 in 6
+  captions:
+  - Win if number is 4, 5, or 6
+  - ''
+  - Win if number is 1, 2, or 3
+  gid: wx9
+wx73B:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 2
+  - 0
+  - 4
+  labels:
+  - 2 in 6
+  - ''
+  - 4 in 6
+  captions:
+  - Win if number is 5, or 6
+  - ''
+  - Win if number is 1, 2, 3, or 4
+  gid: wx9
+wx11B:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 1
+  - 0
+  - 5
+  labels:
+  - 1 in 6
+  - ''
+  - 5 in 6
+  captions:
+  - Win if number is 6
+  - ''
+  - Win if number is 1, 2, 3, 4, or 5
+  gid: wx9
+wx43B:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 4
+  - 0
+  - 2
+  labels:
+  - 4 in 6
+  - ''
+  - 2 in 6
+  captions:
+  - Win if number is 3, 4, 5, or 6
+  - ''
+  - Win if number is 1, or 2
+  gid: wx9
+wx30B:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 1
+  - 4
+  - 1
+  labels:
+  - 1 in 6
+  - 4 in 6
+  - 1 in 6
+  captions:
+  - Win if number is 6
+  - Win if number is 2, 3, 4, or 5
+  - Win if number is 1
+  gid: wx9
+wx63B:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 5
+  - 0
+  - 1
+  labels:
+  - 5 in 6
+  - ''
+  - 1 in 6
+  captions:
+  - Win if number is 2, 3, 4, 5, or 6
+  - ''
+  - Win if number is 1
+  gid: wx9
+wx1B:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 1
+  - 0
+  - 5
+  labels:
+  - 1 in 6
+  - ''
+  - 5 in 6
+  captions:
+  - Win if number is 6
+  - ''
+  - Win if number is 1, 2, 3, 4, or 5
+  gid: wx9
+wx77B:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 2
+  - 0
+  - 4
+  labels:
+  - 2 in 6
+  - ''
+  - 4 in 6
+  captions:
+  - Win if number is 5, or 6
+  - ''
+  - Win if number is 1, 2, 3, or 4
+  gid: wx9
+wx19B:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 5
+  - 0
+  - 1
+  labels:
+  - 5 in 6
+  - ''
+  - 1 in 6
+  captions:
+  - Win if number is 2, 3, 4, 5, or 6
+  - ''
+  - Win if number is 1
+  gid: wx10
+wx60B:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 3
+  - 0
+  - 3
+  labels:
+  - 3 in 6
+  - ''
+  - 3 in 6
+  captions:
+  - Win if number is 4, 5, or 6
+  - ''
+  - Win if number is 1, 2, or 3
+  gid: wx10
+wx92B:
+  outcomes:
+  - 580
+  - 180
+  - 80
+  probabilities:
+  - 3
+  - 0
+  - 3
+  labels:
+  - 3 in 6
+  - ''
+  - 3 in 6
+  captions:
+  - Win if number is 4, 5, or 6
+  - ''
+  - Win if number is 1, 2, or 3
+  gid: wx10
+wx97B:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 4
+  - 0
+  - 2
+  labels:
+  - 4 in 6
+  - ''
+  - 2 in 6
+  captions:
+  - Win if number is 3, 4, 5, or 6
+  - ''
+  - Win if number is 1, or 2
+  gid: wx10
+wx25B:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 3
+  - 0
+  - 3
+  labels:
+  - 3 in 6
+  - ''
+  - 3 in 6
+  captions:
+  - Win if number is 4, 5, or 6
+  - ''
+  - Win if number is 1, 2, or 3
+  gid: wx10
+wx67B:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 5
+  - 0
+  - 1
+  labels:
+  - 5 in 6
+  - ''
+  - 1 in 6
+  captions:
+  - Win if number is 2, 3, 4, 5, or 6
+  - ''
+  - Win if number is 1
+  gid: wx10
+wx35B:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 3
+  - 0
+  - 3
+  labels:
+  - 3 in 6
+  - ''
+  - 3 in 6
+  captions:
+  - Win if number is 4, 5, or 6
+  - ''
+  - Win if number is 1, 2, or 3
+  gid: wx10
+wx72B:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 1
+  - 0
+  - 5
+  labels:
+  - 1 in 6
+  - ''
+  - 5 in 6
+  captions:
+  - Win if number is 6
+  - ''
+  - Win if number is 1, 2, 3, 4, or 5
+  gid: wx10
+wx29B:
+  outcomes:
+  - 580
+  - 230
+  - 180
+  probabilities:
+  - 1
+  - 0
+  - 5
+  labels:
+  - 1 in 6
+  - ''
+  - 5 in 6
+  captions:
+  - Win if number is 6
+  - ''
+  - Win if number is 1, 2, 3, 4, or 5
+  gid: wx10
+wx100B:
+  outcomes:
+  - 230
+  - 180
+  - 80
+  probabilities:
+  - 5
+  - 0
+  - 1
+  labels:
+  - 5 in 6
+  - ''
+  - 1 in 6
+  captions:
+  - Win if number is 2, 3, 4, 5, or 6
+  - ''
+  - Win if number is 1
+  gid: wx10

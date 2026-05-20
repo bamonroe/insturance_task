@@ -1,0 +1,44 @@
+1d:
+  text: >-
+    Use the force! This is in the yaml file.
+1n:
+  text: >-
+    Use the force! This is in the yaml file.
+2d:
+  text: >-
+    <span style='font-size: x-large;'>Important Information for the Next Question</span>
+    <p>
+      <ul>
+        <li>
+          We just asked for your beliefs about how many out of 3 randomly
+          selected people chose to <b>reject</b> a proposed @@dsub@split@@ split of
+          @@dsub@endowment@@, meaning the Proposer and Responder get nothing.
+        </li>
+
+        <li>
+          We would now like to know what you believe is the percentage of tokens
+          <b>actually</b> allocated by <b>everyone</b> in this task today, excluding
+          you, when they were asked this question.
+        </li>
+
+        <li>
+          These tokens were allocated to each potential outcome: Nobody, 1 out of
+          3 people, 2 out of 3 people, or all 3 people.
+        </li>
+
+        <li>
+          The next @@sub@q_left@@ therefore based on the 4 possible outcomes,
+          which were represented by the sliders that you used to allocate your 100
+          tokens when we asked you this question.
+        </li>
+        <p style="display:@@dsub@consistent_prompt@@;">
+        <li>
+          [You allocated @@dsub@token1@@% of your tokens to
+          <b>@@dsub@label1@@</b>, @@dsub@token2@@% of your tokens to
+          <b>@@dsub@label2@@</b>, @@dsub@token3@@% of your tokens to
+          <b>@@dsub@label3@@</b>, and @@dsub@token4@@% of your tokens to
+          <b>@@dsub@label4@@</b>.]
+        </li>
+        </p>
+        </ul>
+    </p>
